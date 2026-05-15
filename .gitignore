@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+dist/
+*.log
+.env
+.env.*
+.DS_Store
+.vercel/
+coverage/
+
+tsconfig.tsbuildinfo
+.tmp-covers/
+author photo.jpg
+book cover .jpg
+author portratit alphonso.png
